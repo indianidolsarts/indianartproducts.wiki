@@ -1,7 +1,7 @@
 
 ![41" Large Wooden Sleeping Buddha](https://cdn.exoticindia.com/images/products/thumbnails/t800x600/sculptures-2019/zdz778.jpg)
 
-When we envision Lord Buddha, a sense of calm, serenity, and peace naturally comes to mind. His iconic expression, depicted with closed eyes and a gentle smile, resonates with tranquility. Buddhism, one of the world's prominent and oldest religions, traces its origins to Siddartha Gautama, a prince who renounced his life of privilege at 29 to seek enlightenment through years of meditation.
+When we envision Lord Buddha, a sense of calm, serenity, and peace naturally comes to mind. His iconic expression, depicted with closed eyes and a gentle smile, resonates with tranquility. [Buddhism](view-source:https://www.exoticindiaart.com/blog/what-do-buddha-statues-symbolize/), one of the world's prominent and oldest religions, traces its origins to Siddartha Gautama, a prince who renounced his life of privilege at 29 to seek enlightenment through years of meditation.
 
 Central to Buddhism is Buddha's teachings, which stemmed from astute observations of life, offering practical approaches that challenged the rigid societal structures of his time. His teachings, interwoven with local cultures as Buddhism spread, formed the basis of modern-day practices.
 
@@ -11,11 +11,11 @@ Following Buddha's passing, symbolic representations—such as sandals and an em
 
 ## The Purpose of the Sleeping Buddha statue
 
-Owning a brass Sleeping Buddha statue can benefit your life in several ways:
+Owning a brass [Sleeping Buddha statue](https://www.exoticindiaart.com/sculptures/buddhist/buddha/) can benefit your life in several ways:
 
 **Enhanced focus**: The statue is believed to imbue surroundings with positive energy, aiding in concentration.
 
-**Increased positivity**: It serves as a constant source of positive energy, dispelling negativity.
+**Increased positivity**: It is a constant source of positive energy, dispelling negativity.
 
 **Vastu Dosha remedy**: Many believe it can rectify architectural issues and negative energy in a space.
 
