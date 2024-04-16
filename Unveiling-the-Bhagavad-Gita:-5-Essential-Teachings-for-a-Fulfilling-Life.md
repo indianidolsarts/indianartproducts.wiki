@@ -1,3 +1,7 @@
+
+![image](https://github.com/indianidolsarts/indianartproducts/assets/149656176/4129a531-0163-45c0-8b1a-a929dd1691d1)
+
+
 The **[Bhagavad Gita](https://www.exoticindia.com/book/hindu/gita/)**, a cornerstone of Hinduism, is a revered scripture also known as the "celestial song." Set on a battlefield, it presents a profound dialogue between Prince Arjuna and the divine charioteer Krishna.  Though veiled in the context of war, the Gita unveils five key themes that hold the potential to transform our lives.
 
 ## 1. Ishvara: The Supreme Lord
