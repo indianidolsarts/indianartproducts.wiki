@@ -17,7 +17,7 @@ Hindu festival [Basant Panchami](https://www.exoticindiaart.com/blog/basant-panc
 
 * Bihar: People mark the birth of the Deo Sun temple that worships the God of the Sun who makes spring grow.
 
-* Bengal: Saraswati devotees participate with great enthusiasm during Saraswati Puja by adopting Goddess Saraswati figures and executing extensive religious rituals.
+* Bengal: Saraswati devotees participate with great enthusiasm during Saraswati Puja by adopting **[Goddess Saraswati](https://www.exoticindiaart.com/sculptures/hindu/goddess/saraswati/)** figures and executing extensive religious rituals.
 
 * Punjab: Maharaja Ranjeet Singh began the kite-flying tradition during which people hold colorful fairs.
 
